@@ -107,7 +107,7 @@ export default function Footer() {
                     className="ml-2 hover:underline"
                     target="_blank"
                   >
-                    Mirpur
+                    Uttara Branch
                   </a>{" "}
                   |
                   <a
@@ -118,6 +118,10 @@ export default function Footer() {
                     Bogura
                   </a>
                 </p>{" "}
+                <p className="text-white text-center md:text-left text-sm leading-relaxed">
+                  <strong>Uttara Branch:</strong>{" "}
+                  H-18, R-4/A, Block C/1, Sector-15, Uttara-1230
+                </p>
                 <p className="text-white text-center md:text-left text-sm leading-relaxed">
                   <strong>Global Branches:</strong>{" "}
                   <a

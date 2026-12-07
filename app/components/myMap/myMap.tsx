@@ -15,7 +15,7 @@ const markerIcon = new L.Icon({
 });
 
 const branches = [
-  { id: 1, name: "Dhaka Branch (Mirpur 11)", position: [23.815778, 90.365278] },
+  { id: 1, name: "Uttara Branch (H-18, R-4/A, Block C/1, Sector-15, Uttara-1230)", position: [23.8768, 90.3694] },
   { id: 1, name: "Dhaka Branch (Dhanmondi)", position: [23.75322872990579, 90.37736195582238] },
   { id: 2, name: "Bogura Branch", position: [24.8445, 89.375278] },
   { id: 3, name: "Sylhet Branch", position: [24.919082662146202, 91.87435028273175] },

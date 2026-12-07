@@ -15,7 +15,7 @@ const HomePageAboutUs = () => {
           solutions. Our mission is simple — to make international opportunities
           accessible, transparent, and reliable for students, patients, and
           business owners. With physical branches across Dhaka, Bogura,
-          Chattogram, Sylhet, Mirpur, and international presence in China, GM
+          Chattogram, Sylhet, Uttara, and international presence in China, GM
           International has built a strong ecosystem that connects Bangladesh
           with the world — especially China.
         </p>
