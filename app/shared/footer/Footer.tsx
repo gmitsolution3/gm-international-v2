@@ -117,11 +117,12 @@ export default function Footer() {
                   >
                     Bogura
                   </a>
-                </p>{" "}
-                <p className="text-white text-center md:text-left text-sm leading-relaxed">
+                </p>
+                {" "}
+                {/* <p className="text-white text-center md:text-left text-sm leading-relaxed">
                   <strong>Uttara Branch:</strong>{" "}
                   H-18, R-4/A, Block C/1, Sector-15, Uttara-1230
-                </p>
+                </p> */}
                 <p className="text-white text-center md:text-left text-sm leading-relaxed">
                   <strong>Global Branches:</strong>{" "}
                   <a
@@ -129,8 +130,9 @@ export default function Footer() {
                     className="hover:underline"
                     target="_blank"
                   >
-                    Guangzhou
-                  </a>{" "}
+                    China
+                  </a>
+                  {/* {" "}
                   |
                   <a
                     href="https://www.facebook.com/profile.php?id=61580654585072"
@@ -138,7 +140,7 @@ export default function Footer() {
                     target="_blank"
                   >
                     Thailand
-                  </a>{" "}
+                  </a>{" "} */}
                   |
                   <a
                     href="https://www.facebook.com/profile.php?id=61580654585072"
@@ -146,7 +148,8 @@ export default function Footer() {
                     target="_blank"
                   >
                     Malaysia
-                  </a>{" "}
+                  </a>
+                  {/* {" "}
                   |
                   <a
                     href="https://www.facebook.com/profile.php?id=61580654585072"
@@ -154,7 +157,7 @@ export default function Footer() {
                     target="_blank"
                   >
                     Australia
-                  </a>{" "}
+                  </a>{" "} */}
                 </p>
                 <p className="text-white text-center md:text-left text-sm leading-relaxed">
                   <strong>Our China Wirehouse Address:</strong>{" "}
