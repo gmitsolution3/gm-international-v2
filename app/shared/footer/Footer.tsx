@@ -140,7 +140,7 @@ export default function Footer() {
                     target="_blank"
                   >
                     Thailand
-                  </a>{" "} */}
+                  </a> */}{" "}
                   |
                   <a
                     href="https://www.facebook.com/profile.php?id=61580654585072"
