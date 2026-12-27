@@ -1,3 +1,5 @@
+export const dynamic = "force-dynamic";
+
 import { Suspense } from "react";
 import { DashboardAnalyticsResponse } from "./Components/types/validations/analytics";
 import InternDashboardAnalyticsMain from "./Components/DashboardAnalytics";

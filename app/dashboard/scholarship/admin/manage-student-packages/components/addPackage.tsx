@@ -48,7 +48,8 @@ export default function AddPackagePage() {
       universityVideoLink: "",
       b2b: false,
       b2bPrice: "",
-      isCSCARequired: false
+      isCSCARequired: false,
+      intake: [] as string[],
     },
   });
 
@@ -157,6 +158,53 @@ export default function AddPackagePage() {
             name="universityDescription"
             from="forUniversityDescription"
           />
+          <div className="space-y-3 rounded-lg border p-4">
+            <div>
+              <h3 className="text-base font-semibold">Available Intake</h3>
+              <p className="text-sm text-muted-foreground">
+                Select the available intake months for this package.
+              </p>
+            </div>
+
+            <Controller
+              name="intake"
+              control={control}
+              rules={{
+                validate: (value) =>
+                  value.length > 0 || "Please select at least one intake",
+              }}
+              render={({ field }) => (
+                <div className="flex flex-wrap gap-4">
+                  {["September", "March"].map((month) => (
+                    <label
+                      key={month}
+                      className="flex items-center gap-2 cursor-pointer rounded-md border px-4 py-3 hover:bg-muted"
+                    >
+                      <Checkbox
+                        checked={field.value.includes(month)}
+                        onCheckedChange={(checked) => {
+                          const currentValues = field.value || [];
+
+                          field.onChange(
+                            checked
+                              ? [...currentValues, month]
+                              : currentValues.filter(
+                                  (value) => value !== month,
+                                ),
+                          );
+                        }}
+                      />
+                      <span className="text-sm font-medium">{month}</span>
+                    </label>
+                  ))}
+                </div>
+              )}
+            />
+
+            {errors.intake && (
+              <p className="text-sm text-red-500">{errors.intake.message}</p>
+            )}
+          </div>
           <div>
             <label className="flex items-center gap-3 text-sm cursor-pointer">
               <Controller
@@ -172,6 +220,8 @@ export default function AddPackagePage() {
               Is this package CSCA required?
             </label>
           </div>
+
+          {/* Intake Selection */}
 
           <div>
             <div className="space-y-2 max-w-xs">

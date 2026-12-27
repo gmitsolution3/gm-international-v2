@@ -1,10 +1,10 @@
-"use client"
+"use client";
 
-import { X } from "lucide-react"
+import { X } from "lucide-react";
 
 interface FilterTagProps {
-  label: string
-  onRemove: () => void
+  label: string;
+  onRemove: () => void;
 }
 
 export default function FilterTag({ label, onRemove }: FilterTagProps) {
@@ -18,8 +18,6 @@ export default function FilterTag({ label, onRemove }: FilterTagProps) {
       >
         <X size={14} className="stroke-3" />
       </button>
-
-      
     </div>
   );
 }

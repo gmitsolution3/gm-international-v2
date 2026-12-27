@@ -1,3 +1,5 @@
+export const dynamic = "force-dynamic";
+
 import CreateInterProfileMain from "../Components/create/CreateInterProfileMain";
 import { getAllBatches } from "../../batch/Components/batch/BatchContent";
 

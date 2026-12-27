@@ -111,6 +111,7 @@ interface Scholarship {
   isCSCARequired?: boolean;
   programs?: string[];
   universityVideoLink?: string;
+  intake: string[];
 }
 
 const ScholarshipPackageInAdminDashboard: React.FC<{
@@ -139,7 +140,13 @@ const ScholarshipPackageInAdminDashboard: React.FC<{
   };
 
   const startEditing = () => {
-    setEditData(selectedScholarship);
+    if (!selectedScholarship) return;
+
+    setEditData({
+      ...selectedScholarship,
+      intake: selectedScholarship.intake ?? [],
+    });
+
     setIsEditing(true);
   };
 
@@ -156,6 +163,23 @@ const ScholarshipPackageInAdminDashboard: React.FC<{
           type === "checkbox" ? (e.target as HTMLInputElement).checked : value,
       });
     }
+  };
+
+  const handleIntakeChange = (e: React.ChangeEvent<HTMLInputElement>) => {
+    if (!editData) return;
+
+    const { value, checked } = e.target;
+
+    const currentIntake = editData.intake ?? [];
+
+    const updatedIntake = checked
+      ? [...currentIntake, value]
+      : currentIntake.filter((month) => month !== value);
+
+    setEditData({
+      ...editData,
+      intake: updatedIntake,
+    });
   };
 
   const handleProgramEdit = (
@@ -206,7 +230,7 @@ const ScholarshipPackageInAdminDashboard: React.FC<{
 
     try {
       const res = await fetch(
-        `${process.env.NEXT_PUBLIC_EXPRESS_BASE_URL}/admin/scholarship-package-management/${editData._id}`,
+        `${process.env.NEXT_PUBLIC_EXPRESS_BASE_URL}/scholarship-package/api/v1/upd-whole-pkg/${editData._id}`,
         {
           method: "PUT",
           headers: { "Content-Type": "application/json" },
@@ -214,8 +238,10 @@ const ScholarshipPackageInAdminDashboard: React.FC<{
         },
       );
 
-      if (!res.ok) toast.error("Update failed");
-
+      if (!res.ok) {
+        toast.error("Update failed");
+        return
+      }
       const updatedData = await res.json();
 
       setScholarships((prev) =>
@@ -632,6 +658,40 @@ const ScholarshipPackageInAdminDashboard: React.FC<{
                           </button>
                         </div>
                       </div>
+
+                      <div>
+                        <label className="block text-sm font-medium text-gray-700 mb-2">
+                          Intake
+                        </label>
+
+                        <div className="flex flex-wrap gap-4 border p-3 rounded-lg">
+                          {["September", "March"].map((month) => (
+                            <label
+                              key={month}
+                              className="flex items-center gap-2 cursor-pointer"
+                            >
+                              <input
+                                type="checkbox"
+                                name="intake"
+                                value={month}
+                                checked={(editData.intake ?? []).includes(
+                                  month,
+                                )}
+                                onChange={handleIntakeChange}
+                                className="w-4 h-4 accent-red-700"
+                              />
+
+                              <span className="text-sm font-medium text-gray-700">
+                                {month}
+                              </span>
+                            </label>
+                          ))}
+                        </div>
+
+                        <p className="text-xs text-gray-500 mt-1">
+                          Select one or both intake months.
+                        </p>
+                      </div>
                     </div>
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                       <div>
@@ -660,6 +720,7 @@ const ScholarshipPackageInAdminDashboard: React.FC<{
                         />
                       </div>
                     </div>
+
                     {/* B2B & CSCA Settings */}
                     <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
                       <div className="flex flex-col">

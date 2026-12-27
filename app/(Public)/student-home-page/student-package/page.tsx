@@ -1,7 +1,8 @@
 import React from "react";
-import ScholarshipPackage from "./components/scholarshipPackage";
+
 import generateSEO from "@/lib/seo";
 import ScholarshipFetch from "@/app/util/scholarship/fetches/fetches";
+import ScholarshipPackage from "./components/scholarshipPackage";
 
 export const metadata = generateSEO(
   "International Student Scholarships for China, Malaysia & Australia",

@@ -2,8 +2,8 @@
 
 import { useState } from "react";
 import { Search, MapPin, Globe, BookOpen } from "lucide-react";
-import { ScholarshipFilterResponse } from "../student-package/components/scholarshipPackage";
 import Link from "next/link";
+import { ScholarshipFilterResponse } from "@/types/scholarship";
 
 interface SearchFilters {
   country: string;

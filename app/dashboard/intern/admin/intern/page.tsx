@@ -1,3 +1,5 @@
+export const dynamic = "force-dynamic";
+
 import { Suspense } from "react";
 import ManageAllInternMain from "./Components/intern/ManageAllInternMain";
 import { IInternListResponse } from "./Components/types/validations/intern";
