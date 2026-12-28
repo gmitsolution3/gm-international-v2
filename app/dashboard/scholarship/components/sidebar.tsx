@@ -74,9 +74,9 @@ export default function Sidebar({
             <Link href="/" className="group">
               <div className="relative">
                 <img
-                  src="https://i.postimg.cc/0QFKdBLv/Frame-3.png"
+                  src="https://res.cloudinary.com/dqyfwfeed/image/upload/v1798435593/fmcitvjbfvvvfusgr2a2.png"
                   alt="logo"
-                  className="w-32 h-32 transition-transform duration-300 group-hover:scale-105"
+                  className="max-w-full h-auto transition-transform duration-300 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-linear-to-r from-red-500/0 to-red-500/0 group-hover:from-red-500/5 group-hover:to-transparent rounded-full transition-all duration-300" />
               </div>

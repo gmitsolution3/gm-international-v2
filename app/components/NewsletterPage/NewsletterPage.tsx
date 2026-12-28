@@ -144,7 +144,7 @@ const NewsletterPage: React.FC = () => {
             >
               {/* <FiMail className="w-10 h-10 text-red-600" /> */}
               <img
-                src="https://i.postimg.cc/WbV55LZS/Group-2.png"
+                src="https://res.cloudinary.com/dqyfwfeed/image/upload/v1798435593/fmcitvjbfvvvfusgr2a2.png"
                 alt="company_logo"
                 className="max-w-20"
               />

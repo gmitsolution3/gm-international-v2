@@ -44,7 +44,7 @@ const Loading: React.FC = () => {
         {/* Logo (Centered inside spinners) */}
         <div className="absolute w-16 h-16 md:w-20 md:h-20 bg-white rounded-full p-2 shadow-sm flex items-center justify-center overflow-hidden">
           <Image
-            src="https://i.postimg.cc/WbV55LZS/Group-2.png"
+            src="https://res.cloudinary.com/dqyfwfeed/image/upload/v1798435593/fmcitvjbfvvvfusgr2a2.png"
             alt="Logo"
             width={80}
             height={80}

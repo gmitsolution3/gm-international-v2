@@ -30,7 +30,7 @@ const TermsAndConditions: React.FC<TermsAndConditionsProps> = ({
             <div className="flex items-center space-x-4 mb-4 md:mb-0">
               <div className="bg-white p-3 rounded-full">
                 <img
-                  src="https://i.postimg.cc/WbV55LZS/Group-2.png"
+                  src="https://res.cloudinary.com/dqyfwfeed/image/upload/v1798435593/fmcitvjbfvvvfusgr2a2.png"
                   alt="company logo"
                   className="w-16 h-16"
                 />

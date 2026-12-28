@@ -89,7 +89,7 @@ export default function Footer() {
               <div className="bg-white rounded-2xl p-3 mb-6 w-24 h-24 flex items-center justify-center">
                 <div className="text-center">
                   <img
-                    src="https://i.postimg.cc/WbV55LZS/Group-2.png"
+                    src="https://res.cloudinary.com/dqyfwfeed/image/upload/v1798435593/fmcitvjbfvvvfusgr2a2.png"
                     alt="company logo"
                     className="max-w-20"
                   />

@@ -1,5 +1,3 @@
-export const dynamic = "force-dynamic";
-
 import { IInternBatchListResponse } from "@/app/dashboard/intern/types/validations/batch";
 import AllInternBatchMain from "./AllInternBatchMain";
 

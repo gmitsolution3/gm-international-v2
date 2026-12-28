@@ -112,9 +112,9 @@ export function NavBar() {
           <NavigationMenuItem>
             <Link href="/">
               <img
-                src="https://i.postimg.cc/WbV55LZS/Group-2.png"
+                src="https://res.cloudinary.com/dqyfwfeed/image/upload/v1798435593/fmcitvjbfvvvfusgr2a2.png"
                 alt="company_logo"
-                className="max-w-20"
+                className="max-w-30"
               />
             </Link>
           </NavigationMenuItem>
@@ -253,9 +253,9 @@ export function NavBar() {
         <div className="flex items-center justify-between px-4 py-3">
           <Link href="/">
             <img
-              src="https://i.postimg.cc/WbV55LZS/Group-2.png"
+              src="https://res.cloudinary.com/dqyfwfeed/image/upload/v1798435593/fmcitvjbfvvvfusgr2a2.png"
               alt="company_logo"
-              className="max-w-16"
+              className="max-w-20"
             />
           </Link>
 

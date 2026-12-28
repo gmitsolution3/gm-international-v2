@@ -48,5 +48,6 @@
     "activityBarTop.activeBorder": "#e7e7e7",
     "statusBar.inactiveBackground": "#335164"
   },
-  "peacock.color": "#335164"
+  "peacock.color": "#335164",
+  "folder-color.pathColors": []
 }

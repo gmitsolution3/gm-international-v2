@@ -88,7 +88,7 @@ export default function UserSidebar({
           <div className="flex items-center gap-3">
             <Link href="/">
               <img
-                src="https://i.postimg.cc/0QFKdBLv/Frame-3.png"
+                src="https://res.cloudinary.com/dqyfwfeed/image/upload/v1798435593/fmcitvjbfvvvfusgr2a2.png"
                 alt=""
                 className="w-28 h-28"
               />

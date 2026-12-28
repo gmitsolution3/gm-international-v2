@@ -55,7 +55,7 @@ export default function UniversityHeroSection({
             <div className="w-12 h-12 rounded flex items-center justify-center">
               {/* <span className="text-red-600 font-bold text-xs">LOGO</span> */}
               <img
-                src="https://i.postimg.cc/WbV55LZS/Group-2.png"
+                src="https://res.cloudinary.com/dqyfwfeed/image/upload/v1798435593/fmcitvjbfvvvfusgr2a2.png"
                 alt="com_logo"
                 className="w-full"
               />

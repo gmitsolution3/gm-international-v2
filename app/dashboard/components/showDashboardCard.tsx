@@ -394,7 +394,7 @@ const MainDashboard: React.FC = () => {
           <div className="flex items-center gap-4">
             <Link href="/" className="hover:opacity-80 transition-opacity">
               <Image
-                src="https://i.postimg.cc/WbV55LZS/Group-2.png"
+                src="https://res.cloudinary.com/dqyfwfeed/image/upload/v1798435593/fmcitvjbfvvvfusgr2a2.png"
                 alt="Company Logo"
                 className="max-w-36 md:max-w-40"
                 width={180}

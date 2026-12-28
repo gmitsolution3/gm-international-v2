@@ -65,7 +65,7 @@ export const B2BLogin = () => {
           {/* Logo */}
           <div className="mb-8">
             <img
-              src="https://i.postimg.cc/WbV55LZS/Group-2.png"
+              src="https://res.cloudinary.com/dqyfwfeed/image/upload/v1798435593/fmcitvjbfvvvfusgr2a2.png"
               alt="com_logo"
               className="max-w-20"
             />

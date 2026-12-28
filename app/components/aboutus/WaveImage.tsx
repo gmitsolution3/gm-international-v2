@@ -33,7 +33,7 @@ export default function WaveLogoSection() {
         {/* Center Logo Container */}
         <div className="relative z-10 rounded-full p-6 flex items-center justify-center w-72 h-72">
           <img
-            src="https://i.postimg.cc/WbV55LZS/Group-2.png"
+            src="https://res.cloudinary.com/dqyfwfeed/image/upload/v1798435593/fmcitvjbfvvvfusgr2a2.png"
             alt="Company Logo"
             className="w-20 h-20 object-contain"
           />

@@ -1,3 +1,5 @@
+export const dynamic = "force-dynamic";
+
 import { Suspense } from "react";
 import BatchContent from "./Components/batch/BatchContent";
 import BatchSkeleton from "./Components/batch/BatchSkeleton";
